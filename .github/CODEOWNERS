@@ -1,11 +1,3 @@
-# This is the CODEOWNERS file.
-# It defines who is responsible for different parts of the codebase.
-
-* @kalviumcommunity/devops-instructors
-/src/payments.js @kalviumcommunity/fintech-team
-/src/auth.js @kalviumcommunity/security-team
-
-
 # Documentation changes require review from the project lead
 
 /docs/ @project-lead
@@ -14,11 +6,10 @@
 
 /src/ @backend-team
 
-# GitHub workflows affect CI/CD and require DevOps review
+# Repository governance and workflow configuration require DevOps review
 
 /.github/ @devops-team
 
-# Configuration files impact deployment and environment behavior
+# Root project configuration files require platform review
 
-/config/ @platform-team
-
+/package.json @platform-team
