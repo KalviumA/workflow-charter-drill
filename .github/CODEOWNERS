@@ -4,3 +4,21 @@
 * @kalviumcommunity/devops-instructors
 /src/payments.js @kalviumcommunity/fintech-team
 /src/auth.js @kalviumcommunity/security-team
+
+
+# Documentation changes require review from the project lead
+
+/docs/ @project-lead
+
+# Application source code requires review from the backend engineering team
+
+/src/ @backend-team
+
+# GitHub workflows affect CI/CD and require DevOps review
+
+/.github/ @devops-team
+
+# Configuration files impact deployment and environment behavior
+
+/config/ @platform-team
+
